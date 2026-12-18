@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Sodium lauryl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C12H25NaO4S"
+  },
+  {
+    "name": "Ammonium lauryl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+]",
+    "formula": "C12H29NO4S"
+  },
+  {
+    "name": "Sodium laureth sulfate",
+    "smiles": "CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H31NaO5S"
+  },
+  {
+    "name": "Sodium dodecylbenzenesulfonate",
+    "smiles": "CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)[O-].[Na+]",
+    "formula": "C18H29NaO3S"
+  },
+  {
+    "name": "Cocamidopropyl betaine",
+    "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+    "formula": "C19H38N2O3"
+  },
+  {
+    "name": "Lauroyl sarcosine",
+    "smiles": "CCCCCCCCCCCC(=O)N(C)CC(=O)[O-]",
+    "formula": "C15H29NO3"
+  },
+  {
+    "name": "Sodium myristyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO4S"
+  },
+  {
+    "name": "Sodium cetyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C16H33NaO4S"
+  },
+  {
+    "name": "Sodium oleyl sulfate",
+    "smiles": "CCCCCCCC=CCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C18H35NaO4S"
+  },
+  {
+    "name": "Disodium lauryl sulfosuccinate",
+    "smiles": "CCCCCCCCCCCCC(=O)OCC(CS(=O)(=O)[O-])C(=O)[O-].[Na+].[Na+]",
+    "formula": "C16H28Na2O7S"
+  },
+  {
+    "name": "Sodium alpha-olefin sulfonate (C14-16)",
+    "smiles": "CCCCCCCCCCCC=CS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H27NaO3S"
+  },
+  {
+    "name": "Sodium stearate",
+    "smiles": "CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+]",
+    "formula": "C18H35NaO2"
+  },
+  {
+    "name": "Sodium palmitate",
+    "smiles": "CCCCCCCCCCCCCCCC(=O)[O-].[Na+]",
+    "formula": "C16H31NaO2"
+  },
+  {
+    "name": "Potassium oleate",
+    "smiles": "CCCCCCCC=CCCCCCCCC(=O)[O-].[K+]",
+    "formula": "C18H33KO2"
+  },
+  {
+    "name": "Triethanolamine lauryl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].OCCN(CCO)CCO",
+    "formula": "C18H41NO7S"
+  },
+  {
+    "name": "Sodium octyl sulfate",
+    "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C8H17NaO4S"
+  },
+  {
+    "name": "Sodium decyl sulfate",
+    "smiles": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C10H21NaO4S"
+  },
+  {
+    "name": "Sodium tridecyl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C13H27NaO4S"
+  },
+  {
+    "name": "Sodium tetradecyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO4S"
+  },
+  {
+    "name": "Sodium hexadecyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C16H33NaO4S"
+  },
+  {
+    "name": "Sodium heptadecyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C17H35NaO4S"
+  },
+  {
+    "name": "Sodium octadecyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C18H37NaO4S"
+  },
+  {
+    "name": "Sodium nonyl sulfate",
+    "smiles": "CCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C9H19NaO4S"
+  },
+  {
+    "name": "Sodium undecyl sulfate",
+    "smiles": "CCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C11H23NaO4S"
+  },
+  {
+    "name": "Sodium pentadecyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C15H31NaO4S"
+  },
+  {
+    "name": "Sodium heneicosyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C21H43NaO4S"
+  },
+  {
+    "name": "Sodium docosyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C22H45NaO4S"
+  },
+  {
+    "name": "Sodium tetracosyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C24H49NaO4S"
+  },
+  {
+    "name": "Sodium hexacosyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C26H53NaO4S"
+  },
+  {
+    "name": "Sodium octacosyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C28H57NaO4S"
+  }
+]

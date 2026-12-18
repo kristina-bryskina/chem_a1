@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Sodium dodecyl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C12H25NaO4S"
+  },
+  {
+    "name": "Sodium lauryl ether sulfate (1 EO)",
+    "smiles": "CCCCC(C)CCCCOCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO5S"
+  },
+  {
+    "name": "Sodium lauryl ether sulfate (2 EO)",
+    "smiles": "CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO6S"
+  },
+  {
+    "name": "Sodium lauryl sulfate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C12H25NaO4S"
+  },
+  {
+    "name": "Sodium dodecylbenzenesulfonate",
+    "smiles": "CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+]",
+    "formula": "C18H29NaO3S"
+  },
+  {
+    "name": "Sodium cocoyl isethionate",
+    "smiles": "CCCCCCCCCCCCCC(=O)NCCOS([O-])=O.[Na+]",
+    "formula": "C15H30NaNO4S"
+  },
+  {
+    "name": "Sodium lauroyl sarcosinate",
+    "smiles": "CCCCCCCCCCCC(=O)N(C)CC([O-])=O.[Na+]",
+    "formula": "C14H26NNaO3"
+  },
+  {
+    "name": "Sodium lauryl sulfoacetate",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)CC([O-])=O.[Na+]",
+    "formula": "C14H27NaO5S"
+  },
+  {
+    "name": "Sodium myreth sulfate (2 EO)",
+    "smiles": "CCCCCCCCCCCC(OCCO)OS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO6S"
+  },
+  {
+    "name": "Sodium lauryl glutamate",
+    "smiles": "CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]",
+    "formula": "C15H26NNa2O5"
+  },
+  {
+    "name": "Sodium lauryl methyl tauride",
+    "smiles": "CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]",
+    "formula": "C13H26NNaO4S"
+  },
+  {
+    "name": "Sodium olefin sulfonate (1-dodecene sulfonate)",
+    "smiles": "CCCCCCCC=CCCCCCS(=O)(=O)[O-].[Na+]",
+    "formula": "C12H23NaO3S"
+  },
+  {
+    "name": "Sodium lauryl ether carboxylate (1 EO)",
+    "smiles": "CCCCCCCCCCCCOCC(=O)[O-].[Na+]",
+    "formula": "C14H27NaO4"
+  },
+  {
+    "name": "Alpha-olefin sulfonate (sodium 1-tetradecene sulfonate)",
+    "smiles": "CCCCCCCCCCCC=CCS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H27NaO3S"
+  },
+  {
+    "name": "Sodium cocamidopropyl betaine",
+    "smiles": "CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC([O-])=O",
+    "formula": "C19H38N2O3S"
+  },
+  {
+    "name": "Sodium lauroyl sarcosinate",
+    "smiles": "CCCCCCCCCCCC(=O)N(C)CC([O-])=O.[Na+]",
+    "formula": "C14H26NNaO3"
+  },
+  {
+    "name": "Sodium cocamidopropyl hydroxysultaine",
+    "smiles": "CCCCCCCCCCCC(=O)NCC[N+](CCO)(CCO)SO3-.[Na+]",
+    "formula": "C19H40N2NaO4S"
+  },
+  {
+    "name": "Sodium cocoyl glutamate",
+    "smiles": "CCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]",
+    "formula": "C15H28NNa2O5"
+  },
+  {
+    "name": "Sodium lauryl ether carboxylate (2 EO)",
+    "smiles": "CCCCCCCCCCCCOCCOCC(=O)[O-].[Na+]",
+    "formula": "C14H29NaO5"
+  },
+  {
+    "name": "Sodium dodecyl diphenyl oxide disulfonate",
+    "smiles": "CCCCCCCCCCCCOc1ccc(cc1)c2ccc(cc2)S(=O)(=O)[O-].[Na+]",
+    "formula": "C24H33NaO5S2"
+  },
+  {
+    "name": "Sodium lauryl sulfonate",
+    "smiles": "CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]",
+    "formula": "C12H25NaO3S"
+  },
+  {
+    "name": "Sodium lauryl ether sulfate (3 EO)",
+    "smiles": "CCCCCCCCCCCCOCCOCCOCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H31NaO7S"
+  },
+  {
+    "name": "Sodium cocamidopropylamine oxide",
+    "smiles": "CCCCCCCCCCCC(=O)NCCN(O)C",
+    "formula": "C16H34N2O2"
+  },
+  {
+    "name": "Sodium lauryl polyoxyethylene sulfate (1 EO)",
+    "smiles": "CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO5S"
+  },
+  {
+    "name": "Sodium lauryl ether carboxylate (3 EO)",
+    "smiles": "CCCCCCCCCCCCOCCOCCOCC(=O)[O-].[Na+]",
+    "formula": "C14H31NaO6"
+  },
+  {
+    "name": "Sodium myristyl sulfate",
+    "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H29NaO4S"
+  },
+  {
+    "name": "Sodium cocoyl methyl taurate",
+    "smiles": "CCCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]",
+    "formula": "C15H30NNaO4S"
+  },
+  {
+    "name": "Sodium octyl sulfate",
+    "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "formula": "C8H17NaO4S"
+  },
+  {
+    "name": "Sodium lauryl N-methyltauride",
+    "smiles": "CCCCCCCCCCCCC(=O)N(C)CCS(=O)(=O)[O-].[Na+]",
+    "formula": "C14H28NNaO4S"
+  },
+  {
+    "name": "Sodium lauryl ether carboxylate (0 EO)",
+    "smiles": "CCCCCCCCCCCCOCC(=O)[O-].[Na+]",
+    "formula": "C14H27NaO3"
+  }
+]

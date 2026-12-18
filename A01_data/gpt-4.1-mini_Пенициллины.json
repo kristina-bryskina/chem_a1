@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Penicillin G",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O",
+    "formula": "C16H18N2O4S"
+  },
+  {
+    "name": "Penicillin V",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3O)C(=O)N2C1=O",
+    "formula": "C16H18N2O5S"
+  },
+  {
+    "name": "Benzylpenicillin potassium salt",
+    "smiles": "[K+].CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O",
+    "formula": "C16H17KN2O4S"
+  },
+  {
+    "name": "Benzathine penicillin G",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O.C1CN(CCN1)C(C)C",
+    "formula": "C23H32N4O4S"
+  },
+  {
+    "name": "Phenoxymethylpenicillin potassium salt",
+    "smiles": "[K+].CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3O)C(=O)N2C1=O",
+    "formula": "C16H17KN2O5S"
+  },
+  {
+    "name": "Ampicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(Cc3ccccc3)N)C(=O)N2C1=O",
+    "formula": "C16H19N3O4S"
+  },
+  {
+    "name": "Ampicillin trihydrate",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(Cc3ccccc3)N)C(=O)N2C1=O.O.O.O",
+    "formula": "C16H19N3O4S.3H2O"
+  },
+  {
+    "name": "Amoxicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(Cc3cc(O)ccc3)N)C(=O)N2C1=O",
+    "formula": "C16H19N3O5S"
+  },
+  {
+    "name": "Cloxacillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=C(C=CC=C3)Cl)C(=O)N2C1=O",
+    "formula": "C16H17ClN3O4S"
+  },
+  {
+    "name": "Dicloxacillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=C(C=CC=C3Cl)Cl)C(=O)N2C1=O",
+    "formula": "C16H16Cl2N3O4S"
+  },
+  {
+    "name": "Flucloxacillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=C(C=CC=C3F)Cl)C(=O)N2C1=O",
+    "formula": "C16H16ClFN3O4S"
+  },
+  {
+    "name": "Methicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=C(C=C3OC)C(C)C)C(=O)N2C1=O",
+    "formula": "C17H19N3O5S"
+  },
+  {
+    "name": "Nafcillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=C(C=C3)C(=O)OCC)C(=O)N2C1=O",
+    "formula": "C21H22N2O5S"
+  },
+  {
+    "name": "Oxacillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=C(C=C3)Cl)C(=O)N2C1=O",
+    "formula": "C19H19ClN3O5S"
+  },
+  {
+    "name": "Procaine penicillin G",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O.CCN(CC)OC(=O)C1=CC=CC=C1",
+    "formula": "C23H29N3O4S"
+  },
+  {
+    "name": "Pivampicillin",
+    "smiles": "CC(C)OC(=O)C1=CC=C(C=C1)C(C)NC(=O)[C@H]2N3C(=O)[C@@H](S2)C(=O)N3C",
+    "formula": "C22H28N3O5S"
+  },
+  {
+    "name": "Benzylpenicillin benzathine salt",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O.C1CN(CCN1)C[C@@H](C)O",
+    "formula": "C23H34N4O5S"
+  },
+  {
+    "name": "Pheneticillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCOC)C(=O)N2C1=O",
+    "formula": "C13H18N2O5S"
+  },
+  {
+    "name": "Metampicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(Cc3ccccc3)N)C(=O)N2C1=O.CN",
+    "formula": "C16H19N3O4S.CH3N"
+  },
+  {
+    "name": "Benzathine penicillin V",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3O)C(=O)N2C1=O.C1CN(CCN1)C(C)C",
+    "formula": "C23H32N4O5S"
+  },
+  {
+    "name": "Phenoxymethylpenicillin",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3O)C(=O)N2C1=O",
+    "formula": "C16H18N2O5S"
+  },
+  {
+    "name": "Penicillin O",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3F)C(=O)N2C1=O",
+    "formula": "C15H16FN2O4S"
+  },
+  {
+    "name": "Penicillin N",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCN)C(=O)N2C1=O",
+    "formula": "C11H17N3O4S"
+  },
+  {
+    "name": "Penicillin X",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=C(C=C3)OC)C(=O)N2C1=O",
+    "formula": "C15H18N2O5S"
+  },
+  {
+    "name": "Penicillin F",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3C)C(=O)N2C1=O",
+    "formula": "C16H20N2O4S"
+  },
+  {
+    "name": "Penicillin K",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2C1=O",
+    "formula": "C13H20N2O4S"
+  },
+  {
+    "name": "Penicillin T",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3Cl)C(=O)N2C1=O",
+    "formula": "C15H16ClN2O4S"
+  },
+  {
+    "name": "Penicillin V potassium salt",
+    "smiles": "[K+].CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3O)C(=O)N2C1=O",
+    "formula": "C16H17KN2O5S"
+  },
+  {
+    "name": "Penicillin G procaine salt",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O.CN(CC)COC(=O)C1=CC=CC=C1",
+    "formula": "C23H29N3O4S"
+  },
+  {
+    "name": "Penicillin G benzathine salt",
+    "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3)C(=O)N2C1=O.C1CN(CCN1)C(C)C",
+    "formula": "C23H32N4O4S"
+  }
+]
